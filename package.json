@@ -1,0 +1,16 @@
+{
+  "name": "leadnexus",
+  "private": true,
+  "packageManager": "bun@1.3.11",
+  "scripts": {
+    "dev": "bun run --cwd frontend dev",
+    "build": "bun run --cwd frontend build",
+    "build:clean": "bun run --cwd frontend build:clean",
+    "start": "bun run --cwd frontend start",
+    "lint": "bun run --cwd frontend lint",
+    "format": "bun run --cwd frontend format",
+    "type-check": "bun run --cwd frontend type-check",
+    "test": "bun run --cwd frontend test",
+    "test:watch": "bun run --cwd frontend test:watch"
+  }
+}

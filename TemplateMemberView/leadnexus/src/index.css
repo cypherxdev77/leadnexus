@@ -1,0 +1,9 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #333330; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #3d3d3a; }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+input[type="datetime-local"]::-webkit-calendar-picker-indicator { filter: invert(0.4); }

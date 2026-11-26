@@ -1,0 +1,50 @@
+# Environnement & secrets (ne jamais versionner)
+.env
+backend/.env
+backend/.env.secrets
+frontend/.env.local
+frontend/.env.production.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Node / Next.js / Bun
+frontend/package-lock.json
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+.turbo/
+
+# Logs & PIDs
+*.log
+*.pid
+.backend.pid
+.frontend.pid
+
+# Données locales
+data/*
+!data/.gitkeep
+backend/data/
+*.db
+backend/tests/benchmark/bench_credentials.json
+backend/tests/benchmark/report.html
+*.sqlite3
+
+# IDE & OS
+.idea/
+.vscode/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
